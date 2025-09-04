@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Lemonade Stand",
+    "slug": "lemonade-stand-app",
+    "version": "1.0.0",
+    "icon": "./assets/skipTheStraw.png",
+    "splash": {
+      "resizeMode": "cover",
+      "backgroundColor": "#2E8B57"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.lemonade-stand-app"
+    },
+    "android": {
+      "package": "com.anonymous.lemonadestandapp"
+    }
+  }
+}

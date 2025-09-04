@@ -1,0 +1,90 @@
+{
+  "name": "lemonade-stand-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A React Native app for a lemonade stand business",
+  "author": "Lemonade Stand Team",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "eject": "expo eject",
+    "test": "jest",
+    "test:watch": "jest --watchAll",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "tsc": "tsc --noEmit",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf node_modules && yarn cache clean",
+    "reinstall": "yarn clean && yarn install",
+    "prepare": "yarn lint && yarn type-check",
+    "e2e:build": "detox build -c ios.sim.debug",
+    "e2e:build:android": "detox build -c android.emu.debug",
+    "e2e:test": "detox test -c ios.sim.debug",
+    "e2e:test:android": "detox test -c android.emu.debug"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "1.17.11",
+    "@react-navigation/native": "^6.1.7",
+    "@react-navigation/stack": "^6.3.17",
+    "@reduxjs/toolkit": "^1.9.5",
+    "axios": "^1.4.0",
+    "expo": "~48.0.21",
+    "expo-constants": "~14.2.1",
+    "expo-device": "5.2.1",
+    "expo-splash-screen": "~0.18.2",
+    "expo-status-bar": "~1.4.4",
+    "lottie-react-native": "5.1.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.71.14",
+    "react-native-country-picker-modal": "^2.0.0",
+    "react-native-gesture-handler": "~2.9.0",
+    "react-native-phone-number-input": "^2.1.0",
+    "react-native-reanimated": "~2.14.4",
+    "react-native-safe-area-context": "4.5.0",
+    "react-native-screens": "~3.20.0",
+    "react-native-skeleton-placeholder": "^5.2.4",
+    "react-redux": "^8.1.1",
+    "redux": "^4.2.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@testing-library/jest-native": "^5.4.2",
+    "@testing-library/react-native": "^12.1.2",
+    "@types/jest": "^29.5.3",
+    "@types/react": "~18.0.27",
+    "@types/react-dom": "~18.0.10",
+    "@types/react-native": "^0.72.2",
+    "@typescript-eslint/eslint-plugin": "^6.1.0",
+    "@typescript-eslint/parser": "^6.1.0",
+    "babel-preset-expo": "9.3.0",
+    "detox": "^20.11.1",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react": "^7.33.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-native": "^4.0.0",
+    "jest": "^29.6.1",
+    "jest-expo": "^49.0.0",
+    "prettier": "^3.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.4"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "yarn": ">=1.22.0"
+  },
+  "detox": {
+    "test-runner": "jest"
+  },
+  "eslintConfig": {
+    "extends": [
+      "eslint:recommended",
+      "plugin:react/recommended",
+      "plugin:react-hooks/recommended",
+      "plugin:@typescript-eslint/recommended"
+    ]
+  }
+}
